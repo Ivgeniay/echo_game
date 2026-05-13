@@ -1,0 +1,5 @@
+remote_theme: just-the-docs/just-the-docs
+title: Echo - Doc
+lang: ru
+baseurl: "/echo_game"
+url: "https://ivgeniay.github.io"

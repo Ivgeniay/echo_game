@@ -1,0 +1,35 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "docs: install",
+            "type": "shell",
+            "command": "bundle install",
+            "options": {
+                "cwd": "${workspaceFolder}/docs"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        
+        {
+            "label": "docs: serve",
+            "type": "shell",
+            //http://localhost:4000/echo_game/
+            "command": "bundle exec jekyll serve --livereload --baseurl \"\"",
+            "options": {
+                "cwd": "${workspaceFolder}/docs"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+    
+    ]
+}
